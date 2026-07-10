@@ -87,9 +87,9 @@ This GitHub profile will contain:
 
 ## 📫 Connect With Me
 
-💼 LinkedIn: Add your LinkedIn URL here
+💼 LinkedIn: https://www.linkedin.com/in/iamsatyamsharma
 
-🐙 GitHub: Add your GitHub username here
+🐙 GitHub: iamsatyamsharma
 
 ---
 
